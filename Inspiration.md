@@ -6,3 +6,4 @@
 - [给孩子的诗（北岛 编）](https://book.douban.com/subject/25913612/)
 - [彩色斑马讲诗歌](https://mp.weixin.qq.com/s?__biz=MzAwNzAwMzA0Nw==&mid=401908178&idx=1&sn=d2a4f24d992f638889d17300a2eb5197&scene=1&srcid=0409GGfIYhIGqmYG7sAdkbVo&key=b28b03434249256beffcb5e4479020cb4d24c56a7f0fe1549536caa9ed1110384ca8260c63d47051fffc154bcf3149b1&ascene=0&uin=MTk5OTM2NDQw&devicetype=iMac15%2C1+OSX+OSX+10.11.4+build(15E65)&version=11020201&pass_ticket=Dd2%2B6eySIyf5yfJgE5LY%2F2atpcMoXJ5FvwJPQzVlLsE%3D)
 - 给孩子的诗 app
+- 原来叶嘉莹给幼儿园的小朋友讲过诗啊～还提议应该在幼儿园开设‘古诗唱游’课。我看看能不能找到更多这方面的资料。另一点启发，读诗也可以结合**故事**，**诗人的故事**，**小朋友的故事**等等～http://history.people.com.cn/n/2014/0930/c372329-25768793.html
